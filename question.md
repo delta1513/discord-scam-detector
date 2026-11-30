@@ -1,0 +1,1 @@
+On a scale between 0 and 1 where 0 is not a scam and 1 is definitely a scam, how likely is it that the provided discord message is in fact a scam and should be deleted immediately?
