@@ -12,7 +12,7 @@ ACCOUNT_ID: str | None = os.environ.get("CLOUDFLARE_ACCOUNT_ID")
 AUTH_TOKEN: str | None = os.environ.get("CLOUDFLARE_AUTH_TOKEN")
 
 logging.basicConfig(
-    level=logging.DEBUG,
+    level=logging.INFO,
     stream=sys.stdout,
     format="%(asctime)s [%(levelname)s] - %(message)s",
 )
