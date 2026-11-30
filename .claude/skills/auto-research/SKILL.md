@@ -23,7 +23,7 @@ Do not focus on the second goal until the first one is completed.
 
 You should work to achieve the goal without breaking these constraints:
 1. You must not introduce any false-positives.
-2. You may only alter the question.md file, state_prefix.md file, and then your own results file "results.txt" which must contain the verbatim results provided in stdout.
+2. You may only alter the question.md file, state_prefix.md file, and then your own results file "results.txt" which must contain the metrics that are relevant to your goal (obtained from the logs).
 3. Unless specified by the user, you may only make at most 3 evaluation attempts (which means running eval.py) to try and improve the system
 
 # After the evaluation
