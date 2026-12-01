@@ -92,3 +92,6 @@ Then `n lts`
 Or , which is better, you can use nvm: https://github.com/nvm-sh/nvm
 n is simple, but nvm more trusted.",0,natural
 34,"curl --request GET --url 'https://api.coinpaprika.com/v1/tickers/grc-gridcoin' | ministral ""What could you tell me about this cryptocurrency ?""",0,natural
+35,"https://grcbazaar.com/listings/z-o-n-a-origin-4t1fgmuz
+
+$1.50 USD which is currently 310 GRC",0,natural
