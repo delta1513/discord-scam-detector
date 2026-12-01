@@ -26,6 +26,15 @@ You should work to achieve the goal without breaking these constraints:
 2. You may only alter the question.md file, state_prefix.md file, and then your own results file "results.txt" which must contain the metrics that are relevant to your goal (obtained from the logs).
 3. Unless specified by the user, you may only make at most 3 evaluation attempts (which means running eval.py) to try and improve the system
 
+# Running the evaluation
+
+- Run the eval from the repo root (the script opens its files by relative path):
+
+      uv run python eval.py 2>&1 | grep -E "failed to predict|Confusion"
+
+  This prints only the misclassified sample IDs and the final metrics line, which has `false_positives`, `false_negatives`, `recall_score` and `precision_score`. With the current 34-row dataset, a run takes under a minute.
+- It needs `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_AUTH_TOKEN` set in the environment.
+
 # After the evaluation
 
 - If the results.txt file is non-existent, run an evaluation and make it.
